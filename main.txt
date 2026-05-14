@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Tribute Page - Subhas Chandra Bose</title>
+
+    <!-- GOOGLE FONT -->
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <div class="outer">
+
+        <!-- HEADER -->
+
+        <div class="header" id="top">
+
+            <h1>Netaji Subhas Chandra Bose</h1>
+
+        </div>
+
+        <!-- IMAGE SECTION -->
+
+        <div class="row">
+
+            <div class="thumbnail">
+
+                <img class="img-responsive"
+                    src="https://upload.wikimedia.org/wikipedia/commons/4/44/Subhas_Chandra_Bose_NRB.jpg"
+                    width="350"
+                    height="350"
+                    alt="Subhas Chandra Bose">
+
+                <div class="caption">
+
+                    <h4>Indian Freedom Fighter & Nationalist Leader</h4>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- CONTENT -->
+
+        <div class="content">
+
+            <!-- INTRO -->
+
+            <div class="intro">
+
+                <p>
+                    Subhas Chandra Bose, popularly known as Netaji,
+                    was one of India's greatest freedom fighters and
+                    nationalist leaders. His courage, leadership, and
+                    unwavering patriotism inspired millions during
+                    India's struggle for independence. He believed in
+                    sacrifice, discipline, and complete freedom for
+                    the nation.
+                </p>
+
+            </div>
+
+            <!-- SECTIONS -->
+
+            <div class="sections">
+
+                <h2>Early Life and Education</h2>
+
+                <p>
+                    Netaji Subhas Chandra Bose was born on 23 January 1897
+                    in Cuttack, Odisha. He was an excellent student and
+                    completed his education from prestigious institutions.
+                    He later went to England and cleared the Indian Civil
+                    Services examination but resigned to serve the nation.
+                </p>
+
+                <h2>Freedom Struggle</h2>
+
+                <p>
+                    Bose actively participated in India's independence movement
+                    and strongly opposed British rule. Unlike many leaders of
+                    his time, he believed freedom should be achieved through
+                    strong resistance and sacrifice.
+                </p>
+
+                <h2>Indian National Army</h2>
+
+                <p>
+                    Netaji formed the Indian National Army (INA) to fight
+                    against British rule with the famous slogan
+                    "Give me blood, and I shall give you freedom."
+                    His leadership motivated thousands of Indians.
+                </p>
+
+                <h2>Leadership and Patriotism</h2>
+
+                <p>
+                    Subhas Chandra Bose was admired for his courage,
+                    determination, and patriotic spirit. His vision for a
+                    strong and united India continues to inspire generations.
+                </p>
+
+                <h2>Legacy</h2>
+
+                <p>
+                    Netaji remains one of the most respected freedom fighters
+                    in Indian history. His sacrifices and contributions towards
+                    the nation are remembered with great pride and respect.
+                </p>
+
+                <h2>Famous Quotes</h2>
+
+                <ul>
+
+                    <li>"Give me blood, and I shall give you freedom."</li>
+
+                    <li>"Freedom is not given, it is taken."</li>
+
+                    <li>"One individual may die for an idea, but that idea will live on."</li>
+
+                    <li>"Life loses half its interest if there is no struggle."</li>
+
+                    <li>"No real change in history has ever been achieved by discussions."</li>
+
+                    <li>"Soldiers who always remain faithful to their nation are invincible."</li>
+
+                </ul>
+
+            </div>
+
+            <!-- BUTTON -->
+
+            <div class="center-button">
+
+                <button>
+
+                    <a href="https://en.wikipedia.org/wiki/Subhas_Chandra_Bose"
+                        target="_blank">
+
+                        Read More
+
+                    </a>
+
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- FOOTER -->
+
+        <div class="footer">
+
+            <p>
+                Written and Coded by
+                <a href="https://www.linkedin.com/in/varsha2906" target="_blank">Varsha</a>
+                <span style="float:right">
+                    <a href="#top">TOP</a>
+                </span>
+            </p>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
